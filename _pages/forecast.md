@@ -131,7 +131,7 @@ See <a href="https://doi.org/10.1029/2025EF006453" target="_blank">Jiménez-Este
 
 <script>
 // DATES_START (rewritten daily by update_website.py; oldest first, keys are verification times YYYYMMDDHH)
-var fcDates = ['2026112818', '2026112900', '2026112906', '2026112912', '2026112918', '2026113000', '2026113006', '2026113012', '2026113018', '2026120100', '2026120106', '2026120112', '2026120118', '2026120200', '2026120206', '2026120212', '2026120218', '2026120300', '2026120306', '2026120312'];
+var fcDates = ['2026112900', '2026112906', '2026112912', '2026112918', '2026113000', '2026113006', '2026113012', '2026113018', '2026120100', '2026120106', '2026120112', '2026120118', '2026120200', '2026120206', '2026120212', '2026120218', '2026120300', '2026120306', '2026120312', '2026120318'];
 // DATES_END
 
 var currentModel  = 'pangu';
@@ -308,7 +308,7 @@ preloadAll();
 ---
 
 <p class="text-muted small mt-4">
-<em>Last updated: 2026-12-01 12:00 UTC</em> &nbsp;&middot;&nbsp;
+<em>Last updated: 2026-12-01 18:00 UTC</em> &nbsp;&middot;&nbsp;
 Counterfactual conditions subtract a CMIP6 multi-model-mean warming delta from ERA5
 (pseudo-global-warming approach), defined as <strong>Present Day (PD) minus Pre-Industrial (PI, 1850&ndash;1900)</strong>.
 </p>
