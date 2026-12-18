@@ -9,8 +9,16 @@ nav_order: 7
 Daily **6-day AI weather forecasts** initialised from ERA5 reanalysis, run under both
 **factual** (current climate) and **counterfactual** (pre-industrial, PGW) conditions.
 The **ACC signal** = Factual &minus; PGW, averaged over 13 initializations all verifying at the
-same target date (lead times 2&ndash;5 days). Stippled dots mark grid points **not significant**
-at p &lt; 0.05 (paired t-test across initializations). Z500 factual contours are overlaid.
+same target date (lead times 2&ndash;5 days, every 6 h). Z500 factual contours are overlaid.
+
+**Dots mark grid points where the signal is *not* statistically significant (p &ge; 0.05); areas
+without dots are significant.** For each of the 13 initializations, the difference Factual &minus; PGW
+(both started from the same date) is computed, and a paired t-test checks whether the mean of these
+differences differs from zero. Forecasts started 6 h apart are correlated, so the test uses an
+effective sample size, n<sub>eff</sub> = n (1 &minus; r<sub>1</sub>) / (1 + r<sub>1</sub>), where
+r<sub>1</sub> is the lag-1 autocorrelation of the differences (typically 4&ndash;8 instead of 13).
+For the multi-model mean, the three models' differences are first averaged for each initialization.
+Maps made before 19 Dec 2026 used Welch's two-sample t-test instead.
 
 See <a href="https://doi.org/10.1029/2025EF006453" target="_blank">Jiménez-Esteve et al. (2025)</a> for methodology.
 
