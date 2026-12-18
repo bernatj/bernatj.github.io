@@ -18,7 +18,6 @@ differences differs from zero. Forecasts started 6 h apart are correlated, so th
 effective sample size, n<sub>eff</sub> = n (1 &minus; r<sub>1</sub>) / (1 + r<sub>1</sub>), where
 r<sub>1</sub> is the lag-1 autocorrelation of the differences (typically 4&ndash;8 instead of 13).
 For the multi-model mean, the three models' differences are first averaged for each initialization.
-Maps made before 19 Dec 2026 used Welch's two-sample t-test instead.
 
 See <a href="https://doi.org/10.1029/2025EF006453" target="_blank">Jiménez-Esteve et al. (2025)</a> for methodology.
 
